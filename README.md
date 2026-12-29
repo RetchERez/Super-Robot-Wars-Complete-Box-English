@@ -205,3 +205,7 @@ Special Thanks to the RetroGameTalk community
 Regards,
 Retch
 ```
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
